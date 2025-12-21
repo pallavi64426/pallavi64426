@@ -1,6 +1,5 @@
 # 💫 About Me:
-SUMMARY <br>Highly motivated Computer Science graduate skilled in building scalable software systems with strong foundations in Data Structures, <br>Algorithms, backend development, Flutter, and AI/ML. Experienced in developing production-ready applications, real-time features, and <br>AI-powered tools. Seeking an entry-level Software Development Engineer role in a high-impact engineering environment. 
-
+SUMMARY <br>Highly motivated Computer Science graduate skilled in building scalable software systems with strong foundations in Data Structures, <br>Algorithms, backend development, Flutter, and AI/ML. Experienced in developing production-ready applications, real-time features, and <br>AI-powered tools. 
 
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/pallavi64426) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Pallavi Singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pallavisingh6442685@gmail.com) 
